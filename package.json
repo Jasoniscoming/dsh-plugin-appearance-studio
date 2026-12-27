@@ -1,6 +1,6 @@
 {
   "name": "dsh-plugin-appearance-studio",
-  "version": "1.2.0",
+  "version": "1.2.1",
   "type": "module",
   "main": "./index.js",
   "description": "Appearance Studio for DeepSeek Harness: apply 24 presentation-matched color palettes, 11 font choices, and 6 cover-pattern backgrounds, with instant preview, local persistence, and one-click native reset.",
