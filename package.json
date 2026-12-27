@@ -1,0 +1,68 @@
+{
+  "name": "dsh-plugin-appearance-studio",
+  "version": "1.2.0",
+  "type": "module",
+  "main": "./index.js",
+  "description": "Appearance Studio for DeepSeek Harness: apply 24 presentation-matched color palettes, 11 font choices, and 6 cover-pattern backgrounds, with instant preview, local persistence, and one-click native reset.",
+  "license": "MIT",
+  "author": "Jasoniscoming",
+  "homepage": "https://github.com/Jasoniscoming/dsh-plugin-appearance-studio#readme",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/Jasoniscoming/dsh-plugin-appearance-studio.git"
+  },
+  "bugs": {
+    "url": "https://github.com/Jasoniscoming/dsh-plugin-appearance-studio/issues"
+  },
+  "keywords": [
+    "dsh-plugin",
+    "deepseek-harness",
+    "appearance",
+    "theme",
+    "fonts",
+    "background"
+  ],
+  "icon": "./assets/icon.png",
+  "engines": {
+    "dsh": ">=0.3.0-rc.5 <0.4.0"
+  },
+  "publishConfig": {
+    "access": "public"
+  },
+  "exports": {
+    ".": "./index.js",
+    "./client": "./lib/client.js",
+    "./cordis.patch.yml": "./cordis.patch.yml",
+    "./package.json": "./package.json",
+    "./locale/*.json": "./locale/*.json",
+    "./icon": "./assets/icon.png"
+  },
+  "files": [
+    "index.js",
+    "lib",
+    "src",
+    "scripts",
+    "locale",
+    "assets",
+    "docs",
+    "cordis.patch.yml",
+    "screenshots.json",
+    "LICENSE",
+    "THIRD_PARTY_NOTICES.md",
+    "CHANGELOG.md",
+    "README.md"
+  ],
+  "scripts": {
+    "build": "node scripts/build.mjs",
+    "sync-themes": "node scripts/sync-presentation-themes.mjs",
+    "verify": "node scripts/verify.mjs"
+  },
+  "dsh": {
+    "bundle": {
+      "patch": "./cordis.patch.yml"
+    },
+    "client": {
+      "platform": "web"
+    }
+  }
+}
