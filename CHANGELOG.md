@@ -1,5 +1,10 @@
 # Changelog
 
+## 1.2.2 — 2026-12-27
+
+- Published the prebuilt package on npm as `dsh-plugin-appearance-studio`, in addition to the GitHub Release tarball.
+- Updated installation instructions to use npm first, with the GitHub Release tarball kept as a fallback.
+
 ## 1.2.1 — 2026-12-27
 
 - Distributed the prebuilt package through GitHub Releases; npm publication is not required for installation.

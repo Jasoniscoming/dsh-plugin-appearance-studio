@@ -74,19 +74,25 @@
 - **支持环境**：在 Windows 11 的 DeepSeek Harness 桌面版 `0.3.0-rc.5` 上实测；其他系统与 DSH 版本未逐一验证。包声明兼容范围为 `>=0.3.0-rc.5 <0.4.0`。
 - **不要求预先安装 dsh-ppt**：主题与字体目录快照已随包附带，运行时不读取 dsh-ppt。
 
-本版本以 GitHub Release 的预构建包发布，**尚未发布到 npm**，因此不要直接把裸包名传给 `dsh plugin add`。在 PowerShell 中运行：
+本版本已发布到 npm。在 DSH 0.3 的终端里可以直接安装固定版本：
 
 ```powershell
-dsh plugin add "https://github.com/Jasoniscoming/dsh-plugin-appearance-studio/releases/download/v1.2.1/dsh-plugin-appearance-studio-1.2.1.tgz"
+dsh plugin add dsh-plugin-appearance-studio@1.2.2
 ```
 
-如果网络下载较慢或失败，可在 [Releases](https://github.com/Jasoniscoming/dsh-plugin-appearance-studio/releases) 页面手动下载 `.tgz`，然后用本地文件路径安装：
+> DSH 内置的 pnpm 可能跳过发布未满 24 小时的新版本；刚发布时请像上面一样写明确版本号。安装后刷新界面；若左侧栏没有马上出现入口，完整重启一次 DSH。点击左下角 **外观**（折叠侧栏后是调色盘图标）即可打开。
+
+### 备用安装方式：GitHub Release 预构建包
+
+如果暂时无法从 npm 安装，可在 [Releases](https://github.com/Jasoniscoming/dsh-plugin-appearance-studio/releases) 页面手动下载 `.tgz`，然后用版本固定的下载地址或本地文件路径安装：
 
 ```powershell
-dsh plugin add "C:\你保存压缩包的目录\dsh-plugin-appearance-studio-1.2.1.tgz"
+dsh plugin add "https://github.com/Jasoniscoming/dsh-plugin-appearance-studio/releases/download/v1.2.2/dsh-plugin-appearance-studio-1.2.2.tgz"
+# 或下载后：
+dsh plugin add "C:\你保存压缩包的目录\dsh-plugin-appearance-studio-1.2.2.tgz"
 ```
 
-安装后刷新界面；若左侧栏没有马上出现入口，完整重启一次 DSH。点击左下角 **外观**（折叠侧栏后是调色盘图标）即可打开。若你通过社区目录安装，目录里的 `tarball` 链接指向同一个 GitHub Release 预构建包。
+若从社区目录安装，目录会同时展示 npm 与 GitHub Release 两种来源。
 
 ### 可选：安装随包的京华老宋体
 
